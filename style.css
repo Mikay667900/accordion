@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+
+body{
+    background-color: rgb(33, 146, 199);
+}
+
+.accordion{
+    width: 80%;
+    height: 100px;
+    background-color: rgba(0, 0, 255, 0.24);
+    margin: 20px;
+    transition: 0.5s;
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    cursor: pointer;
+    color: white;
+}
+
+.text{
+    font-size: 20px;
+    background-color: rgba(255, 0, 0, 0.185);
+    font-weight: normal;
+    letter-spacing: 1px;
+    display: none;
+    color: black;
+}
+
+
+.accordion:hover,
+.accordion:active{
+    background-color: white;
+    color: black;
+}
+
+
+.text.show{
+    display: block;
+}
